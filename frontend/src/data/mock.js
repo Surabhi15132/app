@@ -68,7 +68,7 @@ export const projects = [
       dataPoints: "50,000+ properties",
       localities: "100+ areas covered"
     },
-    github: "https://github.com/surabhi-pandey/gurgaon-house-price-prediction",
+    github: "https://github.com/Surabhi15132/gurgaon-house-price-prediction",
     demo: "#",
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&h=300&fit=crop",
     status: "Completed"
