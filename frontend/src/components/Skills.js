@@ -44,6 +44,22 @@ const Skills = () => {
             </p>
           </div>
 
+          {/* Professional Photo with Data Analysis */}
+          <div className="mb-16">
+            <div className="relative max-w-4xl mx-auto">
+              <img 
+                src="https://images.unsplash.com/photo-1590098563176-07884b06d7f7?w=800&h=400&fit=crop" 
+                alt="Data analyst working with charts and analytics on computer"
+                className="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/20 to-transparent rounded-lg"></div>
+              <div className="absolute left-6 top-6 text-white">
+                <h3 className="text-2xl font-bold mb-2">Transforming Data into Insights</h3>
+                <p className="text-lg opacity-90">Advanced analytics and machine learning in action</p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid lg:grid-cols-2 gap-8">
             {skillCategories.map((category, index) => (
               <Card key={index} className="border-0 shadow-lg hover:shadow-xl transition-shadow">
