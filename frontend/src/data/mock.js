@@ -140,7 +140,7 @@ export const projects = [
       zones: "200+ city zones",
       improvement: "18% demand forecast accuracy"
     },
-    github: "https://github.com/surabhi-pandey/uber-demand-prediction",
+    github: "https://github.com/Surabhi15132/uber-demand-prediction",
     demo: "#",
     image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=500&h=300&fit=crop",
     status: "Completed"
