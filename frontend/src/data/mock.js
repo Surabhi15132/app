@@ -118,7 +118,7 @@ export const projects = [
     },
     github: "https://github.com/surabhi-pandey/swiggy-delivery-prediction",
     demo: "#",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=500&h=300&fit=crop",
+    image: "https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?w=500&h=300&fit=crop",
     status: "Completed"
   },
   {
