@@ -3,25 +3,26 @@
 export const projects = [
   {
     id: 1,
-    title: "CVD Risk Prediction Using Machine Learning",
-    description: "Implemented and compared various ML models including Logistic Regression, Decision Tree, Random Forest, SVM, KNN, Gaussian Naive Bayes, and XGBoost for cardiovascular disease prediction. XGBoost achieved the highest accuracy with near-perfect ROC-AUC scores.",
+    title: "Age & Gender Impact on Cardiovascular Disease Prediction in Indian Population Using Machine Learning",
+    description: "This project focuses on predicting cardiovascular disease (CVD) in the Indian population by analyzing the impact of age and gender along with other clinical factors. Using a multispecialty hospital dataset from India with 1000 subjects, the study compares 7 ML models with XGBoost achieving 99% accuracy. The research demonstrates that age and gender inclusion improves model performance by 1.5% accuracy, providing meaningful predictive power for early heart disease detection.",
     category: "Healthcare ML",
-    technologies: ["Python", "Scikit-learn", "XGBoost", "Pandas", "Matplotlib", "Seaborn"],
+    technologies: ["Python", "Scikit-learn", "XGBoost", "Pandas", "Matplotlib", "Seaborn", "Flask"],
     features: [
-      "Comprehensive model comparison across 7 different algorithms",
-      "Hyperparameter tuning for optimal performance",
-      "Age and gender impact analysis on prediction accuracy",
-      "ROC-AUC score optimization achieving near-perfect results",
-      "Feature importance analysis and model interpretability"
+      "Comprehensive analysis of age and gender impact on CVD prediction accuracy",
+      "Comparison of 7 ML models: Logistic Regression, Decision Tree, Random Forest, SVM, KNN, XGBoost, Naive Bayes",
+      "Clinical dataset with 12 key features including BP, cholesterol, ECG, chest pain type",
+      "Web application deployment for real-time CVD risk prediction using Render",
+      "Feature importance analysis confirming age and gender predictive power"
     ],
     results: {
-      accuracy: "94.5%",
-      rocAuc: "0.98",
       bestModel: "XGBoost",
-      dataPoints: "70,000+ patient records"
+      accuracy: "99%",
+      rocAuc: "0.9997",
+      improvement: "1.5% with age/gender",
+      deployment: "Live web app"
     },
-    github: "https://github.com/Surabhi15132/cvd-risk-prediction",
-    demo: "#",
+    github: "https://github.com/Surabhi15132/MBA-Final-Year-ML-Project/tree/main",
+    demo: "https://cvd-prediction-s8jr.onrender.com/",
     image: "https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?w=500&h=300&fit=crop",
     status: "Completed"
   },
