@@ -27,26 +27,26 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Health & Wellness Recommendation System",
-    description: "Built an intelligent recommendation system that provides personalized health and wellness suggestions based on user health metrics, lifestyle patterns, and medical history using collaborative and content-based filtering.",
-    category: "Healthcare ML",
-    technologies: ["Python", "TensorFlow", "Scikit-learn", "Flask", "MongoDB", "Pandas"],
+    title: "Almaty House Price Prediction",
+    description: "Developed a comprehensive house price prediction model for Almaty, Kazakhstan real estate market using advanced regression techniques and feature engineering. Applied machine learning algorithms to predict property values with high accuracy based on location, amenities, and market trends.",
+    category: "Real Estate Analytics",
+    technologies: ["Python", "Scikit-learn", "XGBoost", "Pandas", "Matplotlib", "Seaborn"],
     features: [
-      "Hybrid recommendation engine combining collaborative and content-based filtering",
-      "Real-time health metric analysis and personalized suggestions",
-      "Integration with wearable device data (fitness trackers, smartwatches)",
-      "Dietary recommendation based on health conditions and preferences",
-      "Exercise routine suggestions tailored to individual fitness levels"
+      "Advanced feature engineering including location scoring and amenity analysis",
+      "Multiple regression models comparison (Linear, Random Forest, XGBoost)",
+      "Comprehensive data preprocessing and outlier detection",
+      "Market trend analysis and price forecasting for different districts",
+      "Interactive visualization of price distribution across Almaty neighborhoods"
     ],
     results: {
-      accuracy: "87.3%",
-      userSatisfaction: "92%",
-      recommendations: "15,000+ generated",
-      users: "2,500+ active users"
+      accuracy: "92.7%",
+      mae: "15,000 KZT",
+      dataPoints: "25,000+ properties",
+      districts: "50+ areas covered"
     },
-    github: "https://github.com/Surabhi15132/health-wellness-recommender",
-    demo: "#",
-    image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500&h=300&fit=crop",
+    github: "https://github.com/Surabhi15132/almaty-house-price-prediction",
+    demo: "https://www.kaggle.com/code/surabhipandey15132/almaty-house-price-prediction",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&h=300&fit=crop",
     status: "Completed"
   },
   {
