@@ -51,7 +51,7 @@ const Hero = () => {
 
           <div className="flex justify-center space-x-6 mb-12">
             <a 
-              href="https://github.com/surabhi-pandey" 
+              href="https://github.com/Surabhi15132" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-gray-600 hover:text-gray-900 transition-colors"
