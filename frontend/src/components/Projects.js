@@ -7,7 +7,7 @@ import { projects } from "../data/mock";
 
 const Projects = () => {
   const [filter, setFilter] = useState("All");
-  const categories = ["All", "Healthcare ML", "Real Estate Analytics", "NLP & Sentiment Analysis", "Operations Analytics", "Recommendation Systems"];
+  const categories = ["All", "Healthcare ML", "Real Estate Analytics", "NLP & Sentiment Analysis", "Operations Analytics", "Time Series Analytics"];
 
   const filteredProjects = filter === "All" 
     ? projects 
