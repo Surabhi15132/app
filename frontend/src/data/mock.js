@@ -39,10 +39,11 @@ export const projects = [
       "Detailed model analysis showing trade-off between accuracy and overfitting prevention"
     ],
     results: {
-      accuracy: "92.7%",
-      mae: "15,000 KZT",
-      dataPoints: "25,000+ properties",
-      districts: "50+ areas covered"
+      bestModel: "Gradient Boosting",
+      testR2: "0.84 (84%)",
+      testMAE: "0.124",
+      performance: "Best trade-off model",
+      modelsCompared: "3 algorithms tested"
     },
     github: "https://github.com/Surabhi15132/almaty-house-price-prediction",
     demo: "https://www.kaggle.com/code/surabhipandey15132/almaty-house-price-prediction",
