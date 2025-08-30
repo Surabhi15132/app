@@ -94,7 +94,7 @@ export const projects = [
     },
     github: "https://github.com/surabhi-pandey/youtube-sentiment-analysis",
     demo: "#",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&h=300&fit=crop",
+    image: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=500&h=300&fit=crop",
     status: "Completed"
   },
   {
