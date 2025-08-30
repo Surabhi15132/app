@@ -22,7 +22,7 @@ export const projects = [
     },
     github: "https://github.com/surabhi-pandey/cvd-risk-prediction",
     demo: "#",
-    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&h=300&fit=crop",
+    image: "https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?w=500&h=300&fit=crop",
     status: "Completed"
   },
   {
