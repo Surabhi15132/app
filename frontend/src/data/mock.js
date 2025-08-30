@@ -32,11 +32,11 @@ export const projects = [
     category: "Real Estate Analytics",
     technologies: ["Python", "Scikit-learn", "XGBoost", "Pandas", "Matplotlib", "Seaborn"],
     features: [
-      "Advanced feature engineering including location scoring and amenity analysis",
-      "Multiple regression models comparison (Linear, Random Forest, XGBoost)",
-      "Comprehensive data preprocessing and outlier detection",
-      "Market trend analysis and price forecasting for different districts",
-      "Interactive visualization of price distribution across Almaty neighborhoods"
+      "Comprehensive model comparison: Linear Regression, Random Forest, Gradient Boosting",
+      "Best model: Gradient Boosting Regressor with optimal generalization and robustness",
+      "Advanced feature engineering and data preprocessing for Almaty real estate market",
+      "Performance evaluation using R² score and Mean Absolute Error metrics",
+      "Detailed model analysis showing trade-off between accuracy and overfitting prevention"
     ],
     results: {
       accuracy: "92.7%",
