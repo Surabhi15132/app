@@ -44,7 +44,7 @@ export const projects = [
       recommendations: "15,000+ generated",
       users: "2,500+ active users"
     },
-    github: "https://github.com/surabhi-pandey/health-wellness-recommender",
+    github: "https://github.com/Surabhi15132/health-wellness-recommender",
     demo: "#",
     image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500&h=300&fit=crop",
     status: "Completed"
