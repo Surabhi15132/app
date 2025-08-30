@@ -28,7 +28,7 @@ export const projects = [
   {
     id: 2,
     title: "Almaty House Price Prediction",
-    description: "Developed a comprehensive house price prediction model for Almaty, Kazakhstan real estate market using advanced regression techniques and feature engineering. Applied machine learning algorithms to predict property values with high accuracy based on location, amenities, and market trends.",
+    description: "Developed a comprehensive house price prediction model for Almaty, Kazakhstan real estate market using advanced regression techniques and feature engineering. Compared multiple ML algorithms with Gradient Boosting Regressor achieving the best balance of accuracy and generalization with 84% R² score and robust performance across test data.",
     category: "Real Estate Analytics",
     technologies: ["Python", "Scikit-learn", "XGBoost", "Pandas", "Matplotlib", "Seaborn"],
     features: [
