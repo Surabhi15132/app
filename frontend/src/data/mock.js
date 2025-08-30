@@ -185,5 +185,5 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/surabhi-pandey-4349a311a/",
   github: "https://github.com/surabhi-pandey",
   medium: "https://medium.com/@surabhi15132",
-  kaggle: "https://kaggle.com/surabhi-pandey"
+  kaggle: "https://www.kaggle.com/surabhipandey15132"
 };
