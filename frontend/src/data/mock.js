@@ -182,7 +182,7 @@ export const personalInfo = {
   location: "Pune, India",
   phone: "+91-7744912535",
   email: "surabhi.pandey@email.com", // Mock email since CV shows placeholder
-  linkedin: "https://linkedin.com/in/surabhi-pandey",
+  linkedin: "https://www.linkedin.com/in/surabhi-pandey-4349a311a/",
   github: "https://github.com/surabhi-pandey",
   medium: "https://medium.com/@surabhi-pandey",
   kaggle: "https://kaggle.com/surabhi-pandey"
