@@ -59,7 +59,7 @@ const Hero = () => {
               <Github size={28} />
             </a>
             <a 
-              href="https://linkedin.com/in/surabhi-pandey" 
+              href="https://www.linkedin.com/in/surabhi-pandey-4349a311a/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-gray-600 hover:text-gray-900 transition-colors"
