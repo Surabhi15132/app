@@ -183,7 +183,7 @@ export const personalInfo = {
   phone: "+91-7744912535",
   email: "surabhi.pandey@email.com", // Mock email since CV shows placeholder
   linkedin: "https://www.linkedin.com/in/surabhi-pandey-4349a311a/",
-  github: "https://github.com/surabhi-pandey",
+  github: "https://github.com/Surabhi15132",
   medium: "https://medium.com/@surabhi15132",
   kaggle: "https://www.kaggle.com/surabhipandey15132"
 };
