@@ -116,7 +116,7 @@ export const projects = [
       orders: "500K+ analyzed",
       improvement: "12% delivery time accuracy"
     },
-    github: "https://github.com/surabhi-pandey/swiggy-delivery-prediction",
+    github: "https://github.com/Surabhi15132/swiggy-delivery-prediction",
     demo: "#",
     image: "https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?w=500&h=300&fit=crop",
     status: "Completed"
