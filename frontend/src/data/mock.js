@@ -92,7 +92,7 @@ export const projects = [
       channels: "500+ analyzed",
       languages: "5 supported"
     },
-    github: "https://github.com/surabhi-pandey/youtube-sentiment-analysis",
+    github: "https://github.com/Surabhi15132/youtube-sentiment-analysis",
     demo: "#",
     image: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=500&h=300&fit=crop",
     status: "Completed"
