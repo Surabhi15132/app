@@ -123,27 +123,26 @@ export const projects = [
   },
   {
     id: 6,
-    title: "Hybrid Movie Recommendation System",
-    description: "Developed a sophisticated hybrid recommendation system combining collaborative filtering, content-based filtering, and deep learning approaches to provide personalized movie recommendations with explanation capabilities.",
-    category: "Recommendation Systems",
-    technologies: ["Python", "TensorFlow", "Scikit-learn", "Surprise", "TMDB API", "Flask", "Redis"],
+    title: "Uber Demand Prediction System",
+    description: "Built a comprehensive demand forecasting system for ride-sharing services using time series analysis, weather data, and event information to predict surge pricing and driver allocation needs across different city zones.",
+    category: "Time Series Analytics",
+    technologies: ["Python", "Prophet", "XGBoost", "GeoPandas", "Weather API", "Plotly", "Apache Spark"],
     features: [
-      "Hybrid approach combining multiple recommendation techniques",
-      "Deep learning-based embedding for user and item representations",
-      "Cold start problem solution for new users and movies",
-      "Explainable recommendations with reasoning behind suggestions",
-      "A/B testing framework for recommendation algorithm comparison"
+      "Multi-zone demand forecasting using historical ride data",
+      "Weather impact analysis on ride demand patterns",
+      "Event-based surge prediction (concerts, sports, holidays)",
+      "Real-time demand visualization dashboard with heatmaps",
+      "Driver allocation optimization based on predicted demand"
     ],
     results: {
-      accuracy: "92.1%",
-      precision: "0.87",
-      recall: "0.84",
-      users: "10K+ served",
-      movies: "50K+ in database"
+      accuracy: "89.3%",
+      mae: "12.5 rides/hour",
+      zones: "200+ city zones",
+      improvement: "18% demand forecast accuracy"
     },
-    github: "https://github.com/surabhi-pandey/hybrid-movie-recommender",
+    github: "https://github.com/surabhi-pandey/uber-demand-prediction",
     demo: "#",
-    image: "https://images.unsplash.com/photo-1489599500-49c1fe64ad8e?w=500&h=300&fit=crop",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=500&h=300&fit=crop",
     status: "Completed"
   }
 ];
