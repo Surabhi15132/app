@@ -20,7 +20,7 @@ export const projects = [
       bestModel: "XGBoost",
       dataPoints: "70,000+ patient records"
     },
-    github: "https://github.com/surabhi-pandey/cvd-risk-prediction",
+    github: "https://github.com/Surabhi15132/cvd-risk-prediction",
     demo: "#",
     image: "https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?w=500&h=300&fit=crop",
     status: "Completed"
