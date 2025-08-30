@@ -55,7 +55,20 @@ const About = () => {
               </div>
             </div>
 
-            <div>
+            <div className="space-y-8">
+              {/* Professional Photo */}
+              <div className="relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1580894912989-0bc892f4efd0?w=600&h=400&fit=crop" 
+                  alt="Data Scientist working on analytics project"
+                  className="w-full h-80 object-cover rounded-lg shadow-lg"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-lg"></div>
+                <div className="absolute bottom-4 left-4 text-white">
+                  <p className="text-sm font-medium">Crafting data-driven solutions</p>
+                </div>
+              </div>
+
               <Card className="bg-gray-50 border-0 shadow-lg">
                 <CardContent className="p-8">
                   <h3 className="text-2xl font-bold text-gray-900 mb-6">Current Focus</h3>
